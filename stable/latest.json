@@ -1,23 +1,23 @@
 {
-  "version": "0.3.16",
+  "version": "0.4.0",
   "notes": "See the GitHub release for full details.",
-  "pub_date": "2026-12-06T10:55:24Z",
+  "pub_date": "2026-12-20T17:54:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaHlRemVCRjJxRk1oQk9vdFY1QUtlSnQ5bGkvcnNORWNILzJTL0FPS0wvdWNpYTBia0RZY09RSTcyOWxKVjk5UHlSOC81OEMvcmRNamlPY3lPSDhXdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNjIwCWZpbGU6TGF0ZW50IE1pbmQuYXBwLnRhci5negpJZ1VUMGVaeUVtQ0x0bUVCelFMb2hSZlBJN3FiQ1MvcXV3eDhmV0Y5dGs5NlNsU0ZSQnpJRnlSODlYTzNsNDBITllacGZOaWVPWDk2TUhMYThPZzZCQT09Cg==",
-      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.3.16/Latent.Mind.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaDVGSDc4eHV4ZVB6c0JqdlE2R1Fxemc4cWl5Z0U5dmZsbEp3UkdTUk5CU0xwWGswTFJ2U1NQakUzTjAvQVM3V2M5ejZCMUNXSG5QODdVQ2hxemRvNmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg3ODc1CWZpbGU6TGF0ZW50IE1pbmQuYXBwLnRhci5negpJWFlHbnF4M1BhNUJMWEJKalZXR1ZpaXUyamozNmtoVDBRY0VqMEUwWG9jZXFLM0I2dEt4TVc2M042RVJQcGxHSjNiaFp3YkFSc0NVbVV5L3NmMmdCQT09Cg==",
+      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.4.0/Latent.Mind.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaHlRemVCRjJxRk1oQk9vdFY1QUtlSnQ5bGkvcnNORWNILzJTL0FPS0wvdWNpYTBia0RZY09RSTcyOWxKVjk5UHlSOC81OEMvcmRNamlPY3lPSDhXdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNjIwCWZpbGU6TGF0ZW50IE1pbmQuYXBwLnRhci5negpJZ1VUMGVaeUVtQ0x0bUVCelFMb2hSZlBJN3FiQ1MvcXV3eDhmV0Y5dGs5NlNsU0ZSQnpJRnlSODlYTzNsNDBITllacGZOaWVPWDk2TUhMYThPZzZCQT09Cg==",
-      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.3.16/Latent.Mind.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaDVGSDc4eHV4ZVB6c0JqdlE2R1Fxemc4cWl5Z0U5dmZsbEp3UkdTUk5CU0xwWGswTFJ2U1NQakUzTjAvQVM3V2M5ejZCMUNXSG5QODdVQ2hxemRvNmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg3ODc1CWZpbGU6TGF0ZW50IE1pbmQuYXBwLnRhci5negpJWFlHbnF4M1BhNUJMWEJKalZXR1ZpaXUyamozNmtoVDBRY0VqMEUwWG9jZXFLM0I2dEt4TVc2M042RVJQcGxHSjNiaFp3YkFSc0NVbVV5L3NmMmdCQT09Cg==",
+      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.4.0/Latent.Mind.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaDZtQ2dxVW0vbGZETVh4N1czUXRsY3B2ejg0QlBnMkF4OUd5bHdJSkxTcElZR0lSamJwa3Q5OVp5R0tVY0lCN3QrWWV1ak8xck9MUG9uaXoxQ3lLTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0NDE5CWZpbGU6TGF0ZW50IE1pbmRfMC4zLjE2X3g2NF9lbi1VUy5tc2kKMXo0UGhBUmRCRkp6SlRJOGNkcVg2YWVCMlVxWjJSQUVwNlQ2U081T1FBcGFIT3JiaVNPU0JQaU1GMzg4QTZqTE5wREcwK0QzdjA3OWt0N1VOYTRDQnc9PQo=",
-      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.3.16/Latent.Mind_0.3.16_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaDZzaGNaeDVKbHViNDRjdDFnT3RnODcyQUNiYzlpYTBQc3BSR2h5eHU4dFVHYUpRcWRjdEg4UnJ2RGZNV1EreDNqeVlwM3Blc3ZPRUdoNzNrRWhINGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg5MDcwCWZpbGU6TGF0ZW50IE1pbmRfMC40LjBfeDY0X2VuLVVTLm1zaQo1bXRROXRTNlNndExtdjBXemdpSnhyd2M1MklQS21qdUlpT2lBVjd1YmRJZUNRbWdsc0loK2JxWllSbExla2R4bVRtVXl6WFhXOGhNUDRxbkozdGpBdz09Cg==",
+      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.4.0/Latent.Mind_0.4.0_x64_en-US.msi"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaHhGbzE0eEZ2TWhJZThSdzN5V215VXVLM1RRcXF2Vk9lT3kwdlZHWEE0b1IyWDJmTDNhYXNPMUVnOEtBSkdDWWlIRHpSVlJ6K0tEOWl4bFhGMUNxOWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0MDA5CWZpbGU6TGF0ZW50IE1pbmRfMC4zLjE2X2FtZDY0LkFwcEltYWdlClZLZU1odUpqNUVnd2tMS0ZVMzFreVNzVkthMmxTTklKWXhXWHdFZ3dYdmViNHR6MDVVdnptdVJlY3g4dGIrOUZvUFVoektmRmlpa0djTXNSVjVoMkRRPT0K",
-      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.3.16/Latent.Mind_0.3.16_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZmlLT1JaTEEvaDdHMHZFbXRESjF3QWZHRW9zVTR4UmhRQVBxNEhkQUxXT1FoTmt0bmU2aHB4emdHNWRiWVBBS1IwK0MzTnY5S0FMdTNYYkMxU25lRzRtRmJCK2lYZEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MzUwCWZpbGU6TGF0ZW50IE1pbmRfMC40LjBfYW1kNjQuQXBwSW1hZ2UKMVlGWFJhTitQeWdWeU5LYUhySXBJdDFPYTA1Sks2VmxzN1daMU1adWJIdS9iL0c3Z1NueFJqY3lRdXVUd3c5clRTRC9LSGJlYWhiQ0ZqOG51VDFSQmc9PQo=",
+      "url": "https://github.com/mraty/latent-mind-dist/releases/download/v0.4.0/Latent.Mind_0.4.0_amd64.AppImage"
     }
   }
 }
