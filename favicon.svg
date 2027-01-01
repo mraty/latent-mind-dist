@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="100 100 824 824">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c6c93"/>
+      <stop offset="1" stop-color="#004569"/>
+    </linearGradient>
+    <rect id="first" x="220" y="206" width="400" height="480" rx="56" transform="rotate(-10 420 446)"/>
+    <rect id="second" x="404" y="338" width="400" height="480" rx="56" transform="rotate(-10 604 578)"/>
+    <clipPath id="shared"><use xlink:href="#first"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#tile)"/>
+  <use xlink:href="#first" fill="#fbf7ec"/>
+  <use xlink:href="#second" fill="#70b4dc"/>
+  <g clip-path="url(#shared)"><use xlink:href="#second" fill="#f2a548"/></g>
+</svg>

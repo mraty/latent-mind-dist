@@ -4,7 +4,7 @@
       "version": "0.4.1",
       "title": "Models on your graphics card",
       "date": "2027-01-01",
-      "preview": true,
+      "preview": false,
       "lede": "On Windows and Linux, models now run on the graphics card. Without a usable one, Latent Mind runs on the processor as before.",
       "groups": [
         {
