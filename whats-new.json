@@ -1,0 +1,183 @@
+{
+  "releases": [
+    {
+      "version": "0.4.1",
+      "title": "Models on your graphics card",
+      "date": "2027-01-01",
+      "preview": true,
+      "lede": "On Windows and Linux, models now run on the graphics card. Without a usable one, Latent Mind runs on the processor as before.",
+      "groups": [
+        {
+          "kind": "New",
+          "items": [
+            "Graphics card support on Windows and Linux, for AMD, Intel and NVIDIA.",
+            "Settings → Models is the one place to choose, download and switch both models, the Thinking model and the Connections model. It recommends models for your computer and shows how much memory each leaves free.",
+            "Settings → Models shows where each model is running, and why if it is not on the graphics card.",
+            "A first-run card offers the two recommended models with their sizes and memory. The Connections model downloads first, then the Thinking model, and nothing downloads until you click.",
+            "Settings → Models says when the recommended model for your computer is not the one you use, and the bottom bar shows \"New recommendation\" until you have seen it.",
+            "Similar notes, Clusters and the Graph work without a Thinking model.",
+            "If a new model does not start, the old one comes back.",
+            "Settings → Models tells you when a newer version of the model you use is recommended. Nothing downloads until you click Update."
+          ]
+        },
+        {
+          "kind": "Improved",
+          "items": [
+            "The first screen, when no folder is open, is one calm page: \"Start writing\" makes a Latent Mind folder in Documents, shows its path with a Change button, and opens a first note ready to type in. \"Open a folder of notes\" opens an existing one. Nothing already in the folder is changed.",
+            "When you quit, or the app is closed or updated, Latent Mind first saves what you typed.",
+            "Model downloads can be paused, resumed and cancelled in Settings → Models, and paused or resumed from the bottom bar. A pause lasts over a restart. The row shows the time left, and checks that the disk has room (2 GB is kept free) before and during a download.",
+            "Without a network the first-run card says \"No internet right now\" and offers to download when you are online.",
+            "The gist cards, in the note and on hover, now show every point of the gist, up to 7 for a long note, and the hover card is fitted beside what you hover.",
+            "Settings → Models replaces searching Hugging Face for other models and the model pickers in the bottom bar and the Connected notes panel. Models you already use keep working.",
+            "Latent Mind has a new app icon: two overlapping notes, the shared part in amber. On macOS 26 it also has dark and tinted versions.",
+            "Checkboxes are larger, easier to click and line up with their text.",
+            "Ticking an action, in a list or in a note's gist, confirms it before the row leaves. Tick again to undo.",
+            "The file list scrolls to a note you have just created or opened.",
+            "On Windows and Linux, models also run on older processors without AVX2.",
+            "What's new, under Help, lists the changes in each release.",
+            "Latent Mind looks for updates while it is open, not only when it starts."
+          ]
+        },
+        {
+          "kind": "Fixed",
+          "items": [
+            "Text typed in the last half second before quitting, closing a tab with its ×, or closing or changing the folder was lost. It is now saved first.",
+            "Switching tabs right after typing could leave the note unsaved, and text typed while a save was being written could be marked as saved. Both are fixed.",
+            "On macOS, quitting with a model loaded no longer shows \"quit unexpectedly\", and the app reopens by itself after an update. Updating from an earlier version still needs you to open the app by hand once.",
+            "When a model's file is gone, Latent Mind now says so, in the bottom bar and wherever the model is needed, and offers it again. Before, a missing Thinking model was silently forgotten.",
+            "Changing the Connections model now asks first, because every note is read again. Similar notes are paused until that is done.",
+            "Notes are indexed again when the model used for Connections changes, so old and new notes can be compared. Choosing another Connections model starts this at once.",
+            "Gist lines no longer show stray angle brackets that some models copy from the prompt.",
+            "A model download that loses its connection no longer starts over: it waits and continues by itself, and a download running when the app closes continues at the next start. The same file can no longer be downloaded twice at once.",
+            "An answer from a local model no longer stops partway when the model produces a special token or a very long one.",
+            "The name box for a new note now shows in long folders."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "title": "Diagrams, code and links",
+      "date": "2026-12-20",
+      "preview": false,
+      "lede": "Notes can hold diagrams and coloured code, and the links you write now count as connections.",
+      "groups": [
+        {
+          "kind": "New",
+          "items": [
+            "Mermaid diagrams are drawn in the editor and in previews. Open one full size, or copy it as an image.",
+            "Fenced code is coloured by language and has a Copy button.",
+            "Suggestions as you type: note titles and headings after `[[`, tags after `#`, and people after `@` in a task.",
+            "Connected notes also lists the notes you have linked. Switch Similar and Linked on or off at the top of the panel."
+          ]
+        },
+        {
+          "kind": "Improved",
+          "items": [
+            "Connected notes reads a diagram by its labels, not its code."
+          ]
+        },
+        {
+          "kind": "Fixed",
+          "items": [
+            "The sidebar says when the vault folder is missing, instead of showing an old file list.",
+            "The graph now draws your own links between notes."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.3.16",
+      "title": "A graph that explains itself",
+      "date": "2026-12-06",
+      "preview": false,
+      "lede": "The graph now shows the same connections as the Connected notes panel, and tells you why two notes connect.",
+      "groups": [
+        {
+          "kind": "New",
+          "items": [
+            "Click the score on a line in the graph to see why the two notes connect.",
+            "Expand or collapse any note in the graph.",
+            "Line styles in the graph tell apart notes connected by meaning and by wording."
+          ]
+        },
+        {
+          "kind": "Improved",
+          "items": [
+            "Participant lists in meeting notes no longer make unrelated notes look connected.",
+            "A connection card leads with the matching passage from the other note.",
+            "Large vaults can have more than 20 clusters.",
+            "The window stays responsive while connections and clusters are worked out."
+          ]
+        },
+        {
+          "kind": "Fixed",
+          "items": [
+            "Notes in hidden folders no longer show up in search, recent notes or action counts.",
+            "Quitting on macOS no longer ends in a crash report."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.3.15",
+      "title": "Better matches for meeting notes",
+      "date": "2026-12-02",
+      "preview": false,
+      "lede": "Connected notes puts less weight on text that repeats inside a note.",
+      "groups": [
+        {
+          "kind": "Improved",
+          "items": [
+            "Sections that repeat within a note, such as the participant list of every meeting, count for less when notes are compared."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.3.14",
+      "title": "Jump to anything",
+      "date": "2026-12-01",
+      "preview": false,
+      "lede": "Press ⌘K, or Ctrl+K on Windows and Linux, to jump to any note, action or command.",
+      "groups": [
+        {
+          "kind": "New",
+          "items": [
+            "The jump-to palette finds notes, actions and commands from anywhere in the app."
+          ]
+        },
+        {
+          "kind": "Improved",
+          "items": [
+            "Recent notes stay in order while you write.",
+            "Keyboard shortcuts work wherever the cursor is, and Help lists the ones the app really has.",
+            "Turning selected text into a note link has moved to ⌘⌥K, or Ctrl+Alt+K."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.3.13",
+      "title": "Themes, and actions that count",
+      "date": "2026-11-29",
+      "preview": false,
+      "lede": "Choose a theme from previews, and leave lists that are not to-dos out of your action counts.",
+      "groups": [
+        {
+          "kind": "New",
+          "items": [
+            "A theme picker with previews in Settings, and two new themes: VS Code Light and VS Code Dark.",
+            "Leave a note or a folder out of the action counts."
+          ]
+        },
+        {
+          "kind": "Improved",
+          "items": [
+            "Connected notes quotes the line that matched, not the first line of the section."
+          ]
+        }
+      ]
+    }
+  ]
+}
